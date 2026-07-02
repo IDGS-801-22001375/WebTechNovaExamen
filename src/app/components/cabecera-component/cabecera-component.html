@@ -1,0 +1,29 @@
+<header class="w-full bg-white shadow-md border-b border-gray-200">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-8 py-4">
+
+    <div>
+      <h1 class="text-3xl font-extrabold text-gray-900">
+        Tech<span class="text-blue-600">Nova</span>
+      </h1>
+      <p class="text-sm text-gray-500 font-medium">
+        Toda la tecnología a tu alcance
+      </p>
+    </div>
+
+    <nav>
+      <ul class="flex items-center gap-8">
+        @for (item of menuItems; track item.link) {
+          <li>
+            <a
+              [routerLink]="item.link"
+              routerLinkActive="text-blue-600 border-b-2 border-blue-600"
+              class="text-gray-700 font-medium hover:text-blue-600 transition-all duration-300 pb-1">
+              {{ item.label }}
+            </a>
+          </li>
+        }
+      </ul>
+    </nav>
+
+  </div>
+</header>
